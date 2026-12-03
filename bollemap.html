@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <href src= "stylesheet" href="bolleMap.css"></href>
+    <link rel= "stylesheet" href="bolleMap.css">
     <meta charset="UTF-8">
     <title>Title</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css">
@@ -12,8 +12,54 @@
 <body>
 <div id="map" style="height: 400px"></div>
 <script type="module">
-    import {LeafletMap, TileLayer} from 'leaflet';
-    // the map code goes here
+    import {LeafletMap, TileLayer, Marker, Icon} from 'leaflet';
+
+    // Selve kortet
+    const map = new LeafletMap('map').setView([55.6761, 12.5683], 13);
+    // Tilelayer altså hvilken type kort det er/ baggrund
+    new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+
+    // Første test punkt på mappet
+    // const marker = new Marker([55.6762, 12.5683]).addTo(map);
+
+    // fetch af alle lokationer der allerede er på deres kort
+
+    // Funktion til at rendere data ind på mappet
+    function renderDataToMap(locationData){
+
+        const newIcon = new Icon({
+            iconUrl: `bollemap filer/${locationData.properties.icon}`,
+            iconSize: [32, 32]
+        })
+        const marker = new Marker([locationData.geometry.coordinates[1], locationData.geometry.coordinates[0]], {icon: newIcon}).addTo(map);
+        marker.bindPopup(`${locationData.properties.name}
+            <br>
+            ${locationData.properties.category}
+            <br>
+            ${locationData.properties.description}`);
+    }
+    fetch("bollemap filer/BMO.geojson")
+        .then(response=>response.json())
+        .then(allLocationsData =>{
+
+
+            ////////////for loop så vi får alle steder ind på kortet///////////////////
+
+            for(let i = 0; i<allLocationsData.features.length; i++){
+
+
+                renderDataToMap(allLocationsData.features[i])
+            }
+
+            ////////////for loop med funktionen så vi får alle steder ind på kortet///////////////////
+
+        })
+        .catch(error=>{console.log(`Der er sket en fejl ${error}`)})
+
+
 </script>
 
 
