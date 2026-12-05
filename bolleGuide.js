@@ -1,38 +1,47 @@
-
-function getFutureLocations () {
+// Henter og viser fremtidige lokationer
+function getFutureLocations() {
     fetch('http://localhost:3000/fremtidigLokation')
         .then(res => res.json())
         .then(locations => {
 
-        const container = document.querySelector('#futureLocations');
-        locations.forEach(location => {
-            const cafe = document.createElement('p');
-            cafe.textContent = location.navn;
-            container.appendChild(cafe);
+            const container = document.querySelector('#futureLocations');
 
-            const voteButton = document.createElement('button');
-            voteButton.textContent = 'Stem';
-            container.appendChild(voteButton);
-            voteButton.addEventListener('click', () => {
-                fetch('http://localhost:3000/fremtidigLokation/vote', {
-                    method: 'POST',
-                    headers: {
-                        "content-type": "application/json",
-                    },
-                    body: JSON.stringify({
-                        lokation_id: location.lokation_id
-                    })
+            locations.forEach(location => {
+                const cafe = document.createElement('p');
+                cafe.textContent = location.navn;
+                container.appendChild(cafe);
+
+                const voteButton = document.createElement('button');
+                voteButton.textContent = 'Stem';
+                container.appendChild(voteButton);
+
+                voteButton.addEventListener('click', () => {
+                    submitVote(location.lokation_id);
                 })
-                    .then(res => res.text())
-                    .then(result => {
-                        console.log(result);
-                        getVotingResults("votingOmraade", "København");
-                    })
             })
         })
+}
+
+getFutureLocations();
+
+// Registrerer en stemme
+function submitVote(lokationId) {
+    fetch('http://localhost:3000/fremtidigLokation/vote', {
+        method: 'POST',
+        headers: {
+            "content-type": "application/json",
+        },
+        body: JSON.stringify({
+            lokation_id: lokationId
+        })
+    })
+        .then(res => res.text())
+        .then(result => {
+            console.log(result);
+            getVotingResults("votingOmraade", "København");
         })
 }
-getFutureLocations();
+
 
 // Se hvor mange stemmer hver cafe har
 function getVotingResults (endpoint, location) {
