@@ -1,6 +1,9 @@
+// Områder man kan vælge: Jylland, Sjælland, Fyn, Bornholm, København, Flere lokationer, Øvrige danske øer og udlandet
+const valgtOmraade ="Jylland"
+
 // Henter og viser fremtidige lokationer
-function getFutureLocations() {
-    fetch('http://localhost:3000/fremtidigLokation')
+function getFutureLocations(omraade) {
+    fetch('http://localhost:3000/fremtidigLokation/valgtOmraade?omraade='+omraade)
         .then(res => res.json())
         .then(locations => {
 
@@ -22,7 +25,6 @@ function getFutureLocations() {
         })
 }
 
-getFutureLocations();
 
 // Registrerer en stemme
 function submitVote(lokationId) {
@@ -38,7 +40,7 @@ function submitVote(lokationId) {
         .then(res => res.text())
         .then(result => {
             console.log(result);
-            getVotingResults("votingOmraade", "København");
+            getVotingResults("votingOmraade", valgtOmraade);
         })
 }
 
@@ -75,4 +77,5 @@ function getVotingResults (endpoint, location) {
 
 
 }
-getVotingResults("votingOmraade","København");
+getFutureLocations(valgtOmraade);
+getVotingResults("votingOmraade",valgtOmraade);
