@@ -153,7 +153,8 @@ function topSode () {
         .then(locations => { const container = document.querySelector('#topSode');
             locations.forEach(location => {
                 const cafe = document.createElement('p');
-                cafe.textContent = `${location.Navn}, ${location.By},${location.sodt_rating}`;                container.appendChild(cafe);
+                cafe.textContent = `${location.Navn}, ${location.By},${location.sodt_rating}`;
+                container.appendChild(cafe);
 
             });
         })
