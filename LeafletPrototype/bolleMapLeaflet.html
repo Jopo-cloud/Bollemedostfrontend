@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel= "stylesheet" href="bolleMap.css">
+    <link rel= "stylesheet" href="bolleMapLeaflet.css">
     <meta charset="UTF-8">
     <title>Title</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css">
@@ -10,6 +10,12 @@
     </script>
 </head>
 <body>
+<input type = "search" id="searchInput" placeholder="Søg efter en BMO">
+<div id="searchResults">
+
+</div>
+
+
 <div id = "mapContainer">
 <div id="map" style="height: 400px"></div>
 
@@ -28,6 +34,6 @@
 </div>
 
 </div>
-<script type="module" src="bolleMap.js"></script>
+<script type="module" src="bolleMapLeaflet.js"></script>
 </body>
 </html>
