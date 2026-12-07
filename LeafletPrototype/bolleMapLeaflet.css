@@ -1,0 +1,9 @@
+#mapContainer
+{display: flex}
+#sidebar {
+    width: 300px;
+display: none
+}
+#map {
+    flex: 1
+}
