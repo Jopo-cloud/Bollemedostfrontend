@@ -39,6 +39,32 @@ categoryDropDown.addEventListener("change", () => {
 
 showTop3(categoryDropDown.value, areaDropDown.value);
 
+console.log("Jeg er inde")
+function bestAtPrice () {
+    fetch(`http://localhost:3000/bollebasen/bestAtPrice`)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Kunne ikke hente data");
+            }
+            return response.json();
+        })
+        .then (statistics => {
+            const bestPriceBMO = statistics.map(statistic => {
+
+                return {
+                    name: statistic.name,
+                    score: statistic.score,
+                    price: statistic.price,
+                    bestValueScore: statistic.score / statistic.price
+                }
+                })
+            bestPriceBMO.sort((a,b) => {
+                return b.bestValueScore - a.bestValueScore
+            })
+            console.log(bestPriceBMO[0])
+})}
+bestAtPrice()
+
 
 
 
