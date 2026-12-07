@@ -32,3 +32,6 @@ header{
 .logo:hover {
     transform: rotate(360deg);
 }
+.background {
+    color:#f9f3e8;
+}
