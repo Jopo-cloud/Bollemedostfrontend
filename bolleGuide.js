@@ -106,6 +106,12 @@ function getVotingResults (endpoint, location) {
 
     container.replaceChildren();
 
+        const heading = document.createElement('h3');
+
+        heading.textContent = location + " - " + totalVotes + " stemmer i alt";
+
+        container.appendChild(heading);
+
     votingResults.forEach(votingResult => {
 
         let percentage = 0;
