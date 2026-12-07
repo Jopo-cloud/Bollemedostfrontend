@@ -1,8 +1,8 @@
 // Områder man kan vælge: Jylland, Sjælland, Fyn, Bornholm, København, Flere lokationer, Øvrige danske øer og udlandet
 // Truncate table -- bruges til at nulstille scoren
 const valgtOmraade ="Sjælland"
-
-//
+// valgte at gå fra område til bynavn så admin mere kan
+// Kig i MySQL for by-navne
 const valgtBy_navn = "Nørrebro"
 
 // Henter og viser fremtidige lokationer
