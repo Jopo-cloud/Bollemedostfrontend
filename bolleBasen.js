@@ -30,6 +30,7 @@ const categoryDropDown = document.getElementById("category");
 
 areaDropDown.addEventListener("change", () => {
     showTop3(categoryDropDown.value, areaDropDown.value);
+    bestAtPrice(areaDropDown.value)
 })
 
 categoryDropDown.addEventListener("change", () => {
@@ -40,8 +41,8 @@ categoryDropDown.addEventListener("change", () => {
 showTop3(categoryDropDown.value, areaDropDown.value);
 
 console.log("Jeg er inde")
-function bestAtPrice () {
-    fetch(`http://localhost:3000/bollebasen/bestAtPrice`)
+function bestAtPrice (area) {
+    fetch(`http://localhost:3000/bollebasen/bestAtPrice?area=${area}`)
         .then(response => {
             if (!response.ok) {
                 throw new Error("Kunne ikke hente data");
@@ -65,9 +66,9 @@ function bestAtPrice () {
             })
             console.log(bestPriceBMO[0])
             const bestValueForBMO = bestPriceBMO[0];
-            bestAtThePrice.textContent = bestValueForBMO.name + " Score: " + bestValueForBMO.score + " Pris: " + bestValueForBMO.price + " kr. " + "Den befinder sig her: " + bestValueForBMO.bynavn;
+            bestAtThePrice.textContent = bestValueForBMO.name + " Pris: " + bestValueForBMO.price + " kr. ";
 })}
-bestAtPrice()
+bestAtPrice(areaDropDown.value)
 
 
 
