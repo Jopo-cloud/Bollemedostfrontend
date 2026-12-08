@@ -49,6 +49,7 @@ function bestAtPrice () {
             return response.json();
         })
         .then (statistics => {
+            const bestAtThePrice = document.getElementById("bestValuePrice");
             const bestPriceBMO = statistics.map(statistic => {
 
                 return {
@@ -62,6 +63,8 @@ function bestAtPrice () {
                 return b.bestValueScore - a.bestValueScore
             })
             console.log(bestPriceBMO[0])
+            const bestValueForBMO = bestPriceBMO[0];
+            bestAtThePrice.textContent = bestValueForBMO.name + " Score: " + bestValueForBMO.score + " Pris: " + bestValueForBMO.price + " kr.";
 })}
 bestAtPrice()
 
