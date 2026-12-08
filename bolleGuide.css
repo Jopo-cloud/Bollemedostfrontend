@@ -9,6 +9,10 @@
     color: var(--text);
 }
 
+#nextBmo {
+    text-align: center;
+}
+
 #votingResults h3 {
     font-size: 20px;
     text-align: left;
