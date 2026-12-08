@@ -1,0 +1,47 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-link {
+    display: block;
+    width: 48px;
+    height: 48px;
+}
+
+.logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+    transition: transform 0.6s ease;
+}
+@media (max-width: 765px) {
+    body {
+        font-size: 16px;
+    }
+}
+
+/*https://claude.ai/share/f4ef85df-5ccf-4274-b288-1a7c88153bdb Har ingen større animation erfaring så har benyttet ai - jopo */
+.logo {
+    width: 120px;
+    transition: transform 0.6s ease;
+}
+
+.logo:hover {
+    transform: rotate(360deg);
+}
+.background {
+    color:#f9f3e8;
+}
+footer {
+    background: #2a1f17;
+    color: #fbe8b0;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+footer a {
+    color: #e8643a;
+}

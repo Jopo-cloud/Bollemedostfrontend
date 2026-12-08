@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel= "stylesheet" href="bolleMapLeaflet.css">
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css">
+    <script type="importmap">
+        {"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.js"}}
+    </script>
+</head>
+<body>
+<input type = "search" id="searchInput" placeholder="Søg efter en BMO">
+<div id="searchResults">
+
+</div>
+
+
+<div id = "mapContainer">
+<div id="map" style="height: 400px"></div>
+
+
+<div id="sidebar">
+    <h2 id="nameOfRestaurant">
+
+    </h2>
+    <p id="category">
+
+    </p>
+    <p id="description">
+
+    </p>
+    <button id="closeSideBarButton">Luk</button>
+</div>
+
+</div>
+<script type="module" src="bolleMapLeaflet.js"></script>
+</body>
+</html>
