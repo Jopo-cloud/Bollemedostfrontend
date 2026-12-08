@@ -35,3 +35,13 @@ header{
 .background {
     color:#f9f3e8;
 }
+footer {
+    background: #2a1f17;
+    color: #fbe8b0;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+footer a {
+    color: #e8643a;
+}
