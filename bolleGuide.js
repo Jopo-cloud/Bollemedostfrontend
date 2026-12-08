@@ -122,7 +122,7 @@ function getVotingResults (endpoint, location) {
 
 
         const result = document.createElement('p');
-        result.textContent = votingResult.navn + " - " + votingResult.antal_stemmer + " stemmer " + percentage.toFixed(1) + " %";
+        result.textContent = votingResult.navn + " - " + votingResult.antal_stemmer + " stemmer ";
         container.appendChild(result);
         const progressBar = document.createElement('div');
         const progressFill = document.createElement('div');
@@ -131,13 +131,14 @@ function getVotingResults (endpoint, location) {
         progressFill.className = "progress-fill";
 
         progressFill.style.width = percentage + "%";
+        progressFill.textContent = percentage.toFixed(1) + "%";
 
         progressBar.appendChild(progressFill);
         container.appendChild(progressBar);
 
 
         const voteButton = document.createElement('button');
-        voteButton.textContent = 'Stem';
+        voteButton.textContent = 'Stem på ' + votingResult.navn;
         container.appendChild(voteButton);
 
         voteButton.addEventListener('click', () => {
