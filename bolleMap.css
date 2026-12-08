@@ -31,6 +31,8 @@
             line-height: 1.5;
             margin-bottom: 16px
         }
+
+
 #bolleMapContainer{
     width: 85%;
     max-width: 800px;
@@ -38,19 +40,71 @@
     box-sizing: border-box;
 }
 
-header img{
+/* Header CSS*/
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+header nav a.active{
+    text-decoration: underline;
+    text-underline-offset: 5px;
 
+}
+
+header{
+    width: 85%;
+    max-width: 800px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+}
+header nav{
+    flex: 1;
+}
+header nav ul{
+
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 
 
+/*https://claude.ai/share/f4ef85df-5ccf-4274-b288-1a7c88153bdb Har ingen større animation erfaring så har benyttet ai til at få logoet til at dreje - jopo */
+.logo {
+    width: 100px;
+    transition: transform 0.6s ease;
+}
+
+.logo:hover {
+    transform: rotate(360deg);
+}
+.background {
+    color:#f9f3e8;
+}
+footer {
+    background: #2a1f17;
+    color: #fbe8b0;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+footer a {
+    color: #e8643a;
+}
+/* Header CSS*/
 
 
 
 
 
 
-@media (min-width: 768px) {
+/* Sørger for at kortet bliver større hvis man bruger noget større end en ipad*/
+@media (min-width: 770px) {
     #bolleMap {
         height: 90vh;
     }
