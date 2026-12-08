@@ -1,0 +1,16 @@
+:root {
+    --background: #FFF8EB;
+    --primary: #F9B05E;
+    --primary-hover: #E99C4D;
+    --accent: #E17B47;
+    --highlight: #FFE08C;
+    --text: #36261C;
+    --muted-text: #75695E;
+    --card-background: #FFFFFF;
+    --border: #E5DCCD;
+    --progress-background: #EFDFCA;
+    --progress-fill: var(--accent);
+}
+body {
+    background-color: var(--background);
+}

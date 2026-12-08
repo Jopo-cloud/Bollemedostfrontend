@@ -1,13 +1,60 @@
+/* Afstemning - Mobile First */
+#votingResults {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 16px;
+    gap: 10px;
+    box-sizing: border-box;
+    color: var(--text);
+}
+
+#votingResults h3 {
+    font-size: 20px;
+    text-align: left;
+}
+
+#votingResults p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Progress bar */
 .progress-bar {
     width: 100%;
     height: 15px;
-    background-color: #efdfca;
+    background-color: var(--progress-background);
     border-radius: 10px;
     overflow: hidden;
 }
 
 .progress-fill {
     height: 100%;
-    background-color: #df843b;
+    background-color: var(--progress-fill);
     border-radius: 10px;
+}
+
+/* Stemmeknap */
+#votingResults button {
+    width: 100%;
+    min-height: 44px;
+    background-color: var(--primary);
+    color: var(--text);
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+#votingResults button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Tablet og desktop */
+@media (min-width: 768px) {
+    #votingResults {
+        max-width: 600px;
+        margin: 0 auto;
+    }
 }
