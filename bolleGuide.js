@@ -124,6 +124,17 @@ function getVotingResults (endpoint, location) {
         const result = document.createElement('p');
         result.textContent = votingResult.navn + " - " + votingResult.antal_stemmer + " stemmer " + percentage.toFixed(1) + " %";
         container.appendChild(result);
+        const progressBar = document.createElement('div');
+        const progressFill = document.createElement('div');
+
+        progressBar.className = "progress-bar";
+        progressFill.className = "progress-fill";
+
+        progressFill.style.width = percentage + "%";
+
+        progressBar.appendChild(progressFill);
+        container.appendChild(progressBar);
+
 
         const voteButton = document.createElement('button');
         voteButton.textContent = 'Stem';
