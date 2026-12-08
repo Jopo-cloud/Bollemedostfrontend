@@ -56,7 +56,8 @@ function bestAtPrice () {
                     name: statistic.name,
                     score: statistic.score,
                     price: statistic.price,
-                    bestValueScore: statistic.score / statistic.price
+                    bestValueScore: statistic.score / statistic.price,
+                    bynavn: statistic.bynavn
                 }
                 })
             bestPriceBMO.sort((a,b) => {
@@ -64,7 +65,7 @@ function bestAtPrice () {
             })
             console.log(bestPriceBMO[0])
             const bestValueForBMO = bestPriceBMO[0];
-            bestAtThePrice.textContent = bestValueForBMO.name + " Score: " + bestValueForBMO.score + " Pris: " + bestValueForBMO.price + " kr.";
+            bestAtThePrice.textContent = bestValueForBMO.name + " Score: " + bestValueForBMO.score + " Pris: " + bestValueForBMO.price + " kr. " + "Den befinder sig her: " + bestValueForBMO.bynavn;
 })}
 bestAtPrice()
 
