@@ -1,21 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel= "stylesheet" href="bolleMapLeaflet.css">
+    <link rel= "stylesheet" href="bolleMap.css">
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Title</title>
 </head>
 <body>
-<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1OuAJsym0nO_mZ-KxDGAuLWYPoEaUHNk&ehbc=2E312F"
-        width="740"
-        height="480">
+<header>
+
+    <a href="hjem.html"> <img src="" alt="gå til forsiden">
+    </a>
+    <nav>
+        <a href="bolleguide.html">Din næste BMO</a>
+        <a href="bolleMap.html" class="active" aria-current="page">Bollemap</a>
+        <a href="bolleBasen.html" >Bollebasen </a>
+    </nav>
+
+</header>
+
+
+<div id="mapInformation">
+    <h2>Besøgte steder på kort.
+    </h2>
+
+    <p>Bollemap
+    </p>
+
+    <p>Vi har besøgt steder med BMO i København, Aarhus, Faaborg, Slagelse og sågar et par enkelte steder i udlandet. På kortet kan du se, hvilke steder vi har besøgt i dit nabolag.
+    </p>
+    <p>Klik i øverste højre hjørne for fuldskærm.
+    </p>
+
+
+</div>
+
+<div id="bolleMapContainer">
+<iframe  id= "bolleMap" src="https://www.google.com/maps/d/u/0/embed?mid=1OuAJsym0nO_mZ-KxDGAuLWYPoEaUHNk&ehbc=2E312F"
+        >
 </iframe>
+</div>
 
 
 
 
 
 
-<script type="module" src="bolleMapLeaflet.js"></script>
+<script type="module" src="bolleMap.js"></script>
 </body>
 </html>
