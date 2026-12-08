@@ -1,22 +1,65 @@
+:root{
+--background: #FFF8EB;
+--primary: #F9B05E;
+--primary-hover: #E99C4D;
+--accent: #E17B47;
+--highlight: #FFE08C;
+--text: #36261C;
+--muted-text: #75695E;
+--card-background: #FFFFFF;
+--border: #E5DCCD;
+--progress-background: #EFDFCA;
+--progress-fill: var(--accent);
+}
+
+
+/*Header*/
+
+#bolleMapContainer{
+    width: 85%;
+    max-width: 800px;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+/* Header CSS*/
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+header nav a.active{
+    text-decoration: underline;
+    text-underline-offset: 5px;
+
+}
+
 header{
-    display: flex;
-    justify-content: space-between;
+    width: 85%;
+    max-width: 800px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    display:flex;
     align-items: center;
 }
+header nav{
+    flex: 1;
+}
+header nav ul{
 
-.logo-link {
-    display: block;
-    width: 48px;
-    height: 48px;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: var(--background);
 }
 
-.logo {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    border-radius: 50%;
-    transition: transform 0.6s ease;
-}
+
+/*logo*/
+
 @media (max-width: 765px) {
     body {
         font-size: 16px;
@@ -26,15 +69,13 @@ header{
 /*https://claude.ai/share/f4ef85df-5ccf-4274-b288-1a7c88153bdb Har ingen større animation erfaring så har benyttet ai - jopo */
 .logo {
     width: 120px;
-    transition: transform 0.6s ease;
-}
-
+    transition: transform 0.6s ease;}
 .logo:hover {
-    transform: rotate(360deg);
-}
-.background {
-    color:#f9f3e8;
-}
+    transform: rotate(360deg);}
+/*logo slut */
+
+
+
 footer {
     background: #2a1f17;
     color: #fbe8b0;
@@ -45,3 +86,38 @@ footer {
 footer a {
     color: #e8643a;
 }
+/*background slut*/
+
+/*Billederne forside */
+.bolle1 {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+}
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+.hero {
+    background: var(--primary);
+    color: white;
+    border-radius: 24px;
+    padding: 16px;
+    text-align: center;
+}
+
+.boks2 {
+    background: var(--highlight);
+    border-radius: 24px;
+    padding: 16px;
+}
+
+@media (min-width: 765px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
