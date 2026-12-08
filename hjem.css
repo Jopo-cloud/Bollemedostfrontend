@@ -11,6 +11,48 @@
 --progress-background: #EFDFCA;
 --progress-fill: var(--accent);
 }
+
+
+/*Header*/
+
+#bolleMapContainer{
+    width: 85%;
+    max-width: 800px;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+/* Header CSS*/
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+header nav a.active{
+    text-decoration: underline;
+    text-underline-offset: 5px;
+
+}
+
+header{
+    width: 85%;
+    max-width: 800px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+}
+header nav{
+    flex: 1;
+}
+header nav ul{
+
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
 body {
     background-color: var(--background);
 }
@@ -50,9 +92,6 @@ header {
 .logo:hover {
     transform: rotate(360deg);}
 /*logo slut */
-
-/*Background*/
-body{ background-color:#f9f3e8 }
 
 
 
