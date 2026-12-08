@@ -3,7 +3,7 @@
 const valgtOmraade ="Sjælland"
 // valgte at gå fra område til bynavn så admin mere kan
 // Kig i MySQL for by-navne
-const valgtBy_navn = "Nørrebro"
+const valgtBy_navn = "Indre by"
 
 // Henter og viser fremtidige lokationer
 /*function getFutureLocations(omraade) {
