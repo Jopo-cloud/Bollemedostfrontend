@@ -108,7 +108,7 @@ function getVotingResults (endpoint, location) {
 
         const heading = document.createElement('h3');
 
-        heading.textContent = location + " - " + totalVotes + " stemmer i alt";
+        heading.innerHTML = `<span class="location">${location}</span> - ${totalVotes} stemmer i alt`;
 
         container.appendChild(heading);
 

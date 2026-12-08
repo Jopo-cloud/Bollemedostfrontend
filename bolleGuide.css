@@ -16,6 +16,11 @@
 #votingResults h3 {
     font-size: 20px;
     text-align: left;
+    color: var(--text);
+}
+.location {
+    font-size: 25px;
+    color: var(--brand-orange);
 }
 
 #votingResults p {
