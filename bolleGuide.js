@@ -3,7 +3,7 @@
 const valgtOmraade ="Sjælland"
 // valgte at gå fra område til bynavn så admin mere kan
 // Kig i MySQL for by-navne
-const valgtBy_navn = "Østerbro"
+const valgtBy_navn = "Nørrebro"
 
 // Henter og viser fremtidige lokationer
 /*function getFutureLocations(omraade) {
@@ -108,7 +108,12 @@ function getVotingResults (endpoint, location) {
 
         const heading = document.createElement('h3');
 
-        heading.innerHTML = `<span class="location">${location}</span> - ${totalVotes} stemmer i alt`;
+        const locationSpan = document.createElement('span');
+        locationSpan.classList.add('location');
+        locationSpan.textContent = location;
+
+        heading.appendChild(locationSpan);
+        heading.append(" - " + totalVotes + " stemmer i alt");
 
         container.appendChild(heading);
 
@@ -138,7 +143,7 @@ function getVotingResults (endpoint, location) {
 
 
         const voteButton = document.createElement('button');
-        voteButton.textContent = 'Stem på ' + votingResult.navn;
+        voteButton.textContent = 'Stem';
         container.appendChild(voteButton);
 
         voteButton.addEventListener('click', () => {
@@ -160,7 +165,12 @@ function bmo () {
         .then(locations => { const container = document.querySelector('#bmo');
             locations.forEach(location => {
                 const cafe = document.createElement('p');
-                cafe.textContent = `${location.Navn}, ${location.By},${location.BMO_Score}`;
+                const cafeName = document.createElement('span');
+                cafeName.classList.add('cafe-name');
+                cafeName.textContent = location.Navn;
+
+                cafe.appendChild(cafeName);
+                cafe.append(`, ${location.By}, ${location.BMO_Score}`);
                 container.appendChild(cafe);
 
             });
@@ -176,7 +186,12 @@ function topSmor () {
         .then(locations => { const container = document.querySelector('#topSmor');
             locations.forEach(location => {
                 const cafe = document.createElement('p');
-                cafe.textContent = `${location.Navn}, ${location.By},${location.Smor_rating}`;
+                const cafeName = document.createElement('span');
+                cafeName.classList.add('cafe-name');
+                cafeName.textContent = location.Navn;
+
+                cafe.appendChild(cafeName);
+                cafe.append(`, ${location.By}, ${location.Smor_rating}`);
                 container.appendChild(cafe);
 
             });
@@ -192,7 +207,12 @@ function topOst () {
         .then(locations => { const container = document.querySelector('#topOst');
             locations.forEach(location => {
                 const cafe = document.createElement('p');
-                cafe.textContent = `${location.Navn}, ${location.By},${location.Ost_rating}`;
+                const cafeName = document.createElement('span');
+                cafeName.classList.add('cafe-name');
+                cafeName.textContent = location.Navn;
+
+                cafe.appendChild(cafeName);
+                cafe.append(`, ${location.By}, ${location.Ost_rating}`);
                 container.appendChild(cafe);
 
             });
@@ -208,7 +228,12 @@ function topKaffe () {
         .then(locations => { const container = document.querySelector('#topKaffe');
             locations.forEach(location => {
                 const cafe = document.createElement('p');
-                cafe.textContent = `${location.Navn}, ${location.By},${location.Kaffe_rating}`;
+                const cafeName = document.createElement('span');
+                cafeName.classList.add('cafe-name');
+                cafeName.textContent = location.Navn;
+
+                cafe.appendChild(cafeName);
+                cafe.append(`, ${location.By}, ${location.Kaffe_rating}`);
                 container.appendChild(cafe);
 
             });
@@ -224,7 +249,12 @@ function topSode () {
         .then(locations => { const container = document.querySelector('#topSode');
             locations.forEach(location => {
                 const cafe = document.createElement('p');
-                cafe.textContent = `${location.Navn}, ${location.By},${location.sodt_rating}`;
+                const cafeName = document.createElement('span');
+                cafeName.classList.add('cafe-name');
+                cafeName.textContent = location.Navn;
+
+                cafe.appendChild(cafeName);
+                cafe.append(`, ${location.By}, ${location.sodt_rating}`);
                 container.appendChild(cafe);
 
             });
@@ -240,7 +270,12 @@ function topKitScore () {
         .then(locations => { const container = document.querySelector('#topKitScore');
             locations.forEach(location => {
                 const cafe = document.createElement('p');
-                cafe.textContent = `${location.Navn}, ${location.By},${location.KIT_score}`;
+                const cafeName = document.createElement('span');
+                cafeName.classList.add('cafe-name');
+                cafeName.textContent = location.Navn;
+
+                cafe.appendChild(cafeName);
+                cafe.append(`, ${location.By}, ${location.KIT_score}`);
                 container.appendChild(cafe);
 
             });

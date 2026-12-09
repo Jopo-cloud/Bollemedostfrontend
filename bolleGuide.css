@@ -1,3 +1,38 @@
+/* Bolle guide */
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 16px;
+}
+
+.guide-card {
+    background-color: var(--card-background) ;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+.guide-card h3 {
+    color: var(--text);
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.guide-card p {
+    color: var(--muted-text);
+    font-size: 12px;
+    margin-top: 0;
+    font-weight: var(--font-body);
+}
+
+.cafe-name {
+    color: var(--brand-orange);
+    font-size: 16px;
+   font-family: 'Chewy', cursive;
+}
+
+
 /* Afstemning - Mobile First */
 #votingResults {
     display: flex;
@@ -70,6 +105,8 @@
 #votingResults button:hover {
     background-color: var(--primary-hover);
 }
+
+
 
 /* Tablet og desktop */
 @media (min-width: 768px) {
