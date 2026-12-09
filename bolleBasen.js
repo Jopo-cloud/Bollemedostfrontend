@@ -66,7 +66,7 @@ function bestAtPrice (area) {
             })
             console.log(bestPriceBMO[0])
             const bestValueForBMO = bestPriceBMO[0];
-            bestAtThePrice.textContent = bestValueForBMO.name + " Pris: " + bestValueForBMO.price + " kr. ";
+            bestAtThePrice.textContent = bestValueForBMO.name + ": Pris: " + bestValueForBMO.price + " kr. ";
 })}
 bestAtPrice(areaDropDown.value)
 
