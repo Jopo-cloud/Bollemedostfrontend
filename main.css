@@ -115,6 +115,9 @@ footer a {
 
 
 /* BURGER MENU/BMO MENU styling */
+
+
+
 #phoneHeader{
     display: none;
 }
@@ -128,6 +131,14 @@ footer a {
     }
     #phoneNav.open{
         display: block;
+    }
+    #phoneNav{
+        width:100%;
+        background-color: var(--card-background);
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        padding: 12px;
+        box-sizing: border-box;
     }
     #phoneHeader{
         display:flex;
