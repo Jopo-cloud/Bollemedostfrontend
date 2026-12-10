@@ -5,6 +5,7 @@
     <title>Bolle guide</title>
     <link rel="stylesheet" href="bolleGuide.css">
     <script src="bolleGuide.js"></script>
+    <script type="module" src="main.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="main.css">
 
@@ -14,7 +15,7 @@
 <header>
 
 
-    <nav>
+    <nav id="desktopNav">
         <ul>
             <li><a href="hjem.html"> <img src="Billeder/bmo - logo.png" class="logo" alt="gå til forsiden"></a> </li>
             <li><a href="bolleGuide.html" class="active">Den bedste bolle</a></li>
@@ -22,6 +23,23 @@
             <li><a href="bolleBasen.html">Det nørdede hjørne</a></li>
         </ul>
 
+    </nav>
+
+    <div id="phoneHeader">
+        <a href="hjem.html"> <img src="Billeder/bmo - logo.png" class="logo" alt="gå til forsiden"></a>
+        <button id="bmoMenuButton">
+            <span id="topBun"></span>
+            <span id="middlePart"></span>
+            <span id="bottomBun"></span>
+        </button>
+    </div>
+
+    <nav id="phoneNav">
+        <ul>
+            <li><a href="bolleGuide.html" class="active">Den bedste bolle</a></li>
+            <li><a href="bolleMap.html">BolleMap</a></li>
+            <li><a href="bolleBasen.html">Det nørdede hjørne</a></li>
+        </ul>
     </nav>
 </header>
 <main id="bolleguideMain">

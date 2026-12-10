@@ -11,7 +11,7 @@
 
 <body>
 <header>
-    <nav>
+    <nav id="desktopNav">
         <ul>
             <li><a href="hjem.html"> <img src="Billeder/bmo - logo.png" class="logo" alt="gå til forsiden"></a> </li>
             <li><a href="bolleGuide.html">Den bedste bolle</a></li>
@@ -20,6 +20,23 @@
         </ul>
 
     </nav>
+    <div id="phoneHeader">
+        <a href="hjem.html"> <img src="Billeder/bmo - logo.png" class="logo" alt="gå til forsiden"></a>
+        <button id="bmoMenuButton">
+            <span id="topBun"></span>
+            <span id="middlePart"></span>
+            <span id="bottomBun"></span>
+        </button>
+    </div>
+
+    <nav id="phoneNav">
+        <ul>
+            <li><a href="bolleGuide.html">Den bedste bolle</a></li>
+            <li><a href="bolleMap.html">BolleMap</a></li>
+            <li><a href="bolleBasen.html">Det nørdede hjørne</a></li>
+        </ul>
+    </nav>
+
 </header>
 <main>
     <section class="hero">
@@ -66,5 +83,6 @@
     </blockquote>
     <a href="https://www.instagram.com/bolle.med.ost">@bolle.med.ost</a>
 </footer>
+<script src="main.js"></script>
 </body>
 </html>
