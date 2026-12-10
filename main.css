@@ -151,7 +151,7 @@ footer a {
         content: url("phoneNavIkoner/star.svg");
     }
     #phoneNav li{
-        width: 100%
+        width: 100%;
     }
     /*IKONER til phoneNav*/
     #phoneNav a.active{
