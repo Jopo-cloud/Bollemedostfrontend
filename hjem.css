@@ -84,14 +84,14 @@ body {
 
 
 
-footer {
+blockquote {
     background: #FFF8EB;
     color: #fbe8b0;
     text-align: center;
     padding: 24px 16px;
 }
 
-footer a {
+blockquote a {
     color: #e8643a;
 }
 /*background slut*/
@@ -113,7 +113,7 @@ footer a {
 .boks1, .boks4 {
     width: 100%;
     height: 100%;
-    aspect-ratio:1/1.25;
+    aspect-ratio:1/0,55;
     border-radius: 24px;
     overflow: hidden;
 }
@@ -126,7 +126,7 @@ footer a {
     display: block;
 }
 
-.boks2, .boks3 {
+.boks2,{
     width: auto;
     height: auto;
     border-radius: 24px;
@@ -134,31 +134,40 @@ footer a {
     border-radius: 24px;
     padding: 16px;
 }
-    /* Boks 3 rangliste */
-    .boks3 ol {
-        margin: 0;
-        padding-left: 20px;
-        color: var(--text);
-    }
-
-    .boks3 li {
-        padding: 6px 0;
-    }
-
-    .boks3 a {
-        color: var(--text);
-        font-weight: bold;
-        text-decoration: none;
-    }
-
-    .boks3 a:hover {
-        color: var(--accent);
-    }
 .boks2, .boks3{
     width: auto;
     height: auto;
     display: block;
     border-radius: 24px;}
+
+/* Boks 3 rangliste */
+.boks3 ol {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--text);
+}
+
+.boks3 li {
+    padding: 6px 0;
+}
+
+.boks3 li a {
+    color: var(--text);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.boks3 li a:hover {
+    color: var(--accent);
+}
+
+
+
+
+
+
+
+
 
 /*laptop view*/
 @media (min-width: 765px) {
