@@ -39,10 +39,16 @@
 
 
 </header>
-<section class="top3-section">
+<section id="introBollebasen">
+<h2> Velkommen til Bollebasen</h2>
+<p> Her mødes kærligheden til boller med ost og fascinationen af data.
+    Bollebasen samler bedømmelserne af de forskellige bagerier og caféer vi har prøvet.
+Her kan du udforske resultaterne, sammenligne steder og se de bedst bedømte steder
+Gå på opdagelse i statistikkerne og se hvad der gemmer sig bag tallene</p>
+</section>
 
+<section class="top3-section">
     <h2>Et kig på toppen</h2>
-    <p> </p>
     <p class="bestCat">
         Se de bedst bedømte steder i hver kategori
     </p>
@@ -95,7 +101,8 @@
     </select>
 
     <div id="top3List"> </div>
-    <button onclick="window.location.href='bolleMap.html'" class="bolleMapbtn"> Find dem på BolleMappet her!</button>
+    <br>
+    <button onclick="window.location.href='bolleMap.html'" class="bolleMapbtn"> Find dem på Bollemappet her!</button>
 </section>
 
 
@@ -107,13 +114,22 @@
 
 </section>
 
+<section id="introForms">
+
+<h3> Bag tallene - hvordan beregnes scorerne?</h3>
+
+    <p> For at kunne sammenligne de forskellige bedømmelser har vi udviklet to beregningsmodeller: BMO-score og KIT-score.
+
+    Begge scorer tager udgangspunkt i et vægtet gennemsnit, derudover indgår et fradrag, som tager højde for forskellen mellem den højeste og den laveste bedømmelse.
+
+    BMO-scoren fokuserer på sammensætningen af bolle, ost og smør, mens KIT-scoren udvides af vurderingen til at inkludere sødt bagværk og kaffe.
+
+    Nedenfor kan du se de matematiske formler, få indsigt i beregningen af scoren og se alle vores bedømmelser</p>
+</section>
 <section id="aboutForms">
 
     <div class="scoreFormel">
-    <h3> BMO score</h3>
-
-        <p> BMO-scoren måler kvaliteten af sammensætningen af bolle, ost og smør</p>
-
+    <h4> BMO score</h4>
 
 <section class="calculateFormel">
     <div class="firstStep">
@@ -138,10 +154,8 @@
 
     </div>
 </section>
-        <h3> KIT score</h3>
 
-        <p> KIT-scoren er lavet for at kunne vurdere hele oplevelsen af både BMO, sødt bagværk og kaffe</p>
-
+        <h4> KIT score</h4>
 
             <section class="calculateFormel kitFormel">
 
@@ -166,8 +180,8 @@
                 </div>
 
         </section>
+<!-- Opstillingen af formlerne og metoden, er guidet af AI - ChatGPT -->
 
-        <p> Begge scorerne er baseret på et vægtet gennemsnit og er afrundet til 1 decimal</p>
     </div>
 
     <div class="bestValueFormel"> </div>
