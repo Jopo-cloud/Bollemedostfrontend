@@ -6,7 +6,7 @@
         border-radius: 12px;
     }
         body {
-        background-color: #F9F3E8;
+        background-color: #FFF8EB;
     }
         #mapInformation{
             background-color:#FF9F42;
@@ -50,8 +50,12 @@
 
 
 
+
+
+
+
 /* Sørger for at kortet bliver større hvis man bruger noget større end en ipad*/
-@media (min-width: 770px) {
+@media (min-width: 780px) {
     #bolleMap {
         height: 90vh;
     }
