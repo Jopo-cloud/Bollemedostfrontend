@@ -70,11 +70,6 @@ function bestAtPrice (area) {
 })}
 bestAtPrice(areaDropDown.value)
 
-
-
-
-
-
 /*  Nedenstående er gemt til at hente og lave en chart
 fetch("http://localhost:3000/bollebasen/top3")
 

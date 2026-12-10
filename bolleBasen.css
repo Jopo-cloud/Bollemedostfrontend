@@ -81,7 +81,12 @@
 .bestForTheBuck {
 
 }
-
+#excelImage {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    justify-content: center;
+}
 /*laptop view*/
 @media (min-width: 765px) {
     .grid {
