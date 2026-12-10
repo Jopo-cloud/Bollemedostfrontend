@@ -8,6 +8,7 @@ bmoKnappen.addEventListener("click", ()=>{
         {navBar.classList.remove("open")}
 
         else{navBar.classList.add("open")}
+    console.log("BMO-knappen er blevet klikket")
     }
 
 )

@@ -42,77 +42,7 @@
 
 
 
-/*BMO MENU styling */
 
-
-#phoneHeader{
-    display: none;
-}
-#phoneNav{
-    display:none;
-}
-@media (width < 780px) {
-#desktopNav {
-    display:none;
-
-}
-    #phoneNav.open{
-        display: block;
-    }
-#phoneHeader{
-    display:flex;
-    width:100%;
-    justify-content: space-between;
-    align-items: center;
-}
-#bmoMenuButton{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding:5px;
-}
-#topBun{
-    width:45px;
-    height:18px;
-    background-color: #C98A45;
-    border-top-left-radius: 45px;
-    border-top-right-radius: 45px;
-}
-#middlePart{
-    width: 49px;
-    height:7px;
-    background-color:#F6C743;
-    border-radius: 2px;
-    transform: rotate(6deg);
-
-}
-#bottomBun{
-    width:45px;
-    height:10px;
-    background-color: #C98A45;
-    border-bottom-left-radius: 45px;
-    border-bottom-right-radius: 45px;
-}
-
-
-header{
-    display:flex;
-    flex-direction: column;
-}
-
-#phoneNav ul{
-    display:flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-}
-}
-
-/* BMO MENU STYLING*/
 
 
 
