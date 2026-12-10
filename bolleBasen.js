@@ -64,7 +64,7 @@ function bestAtPrice (area) {
             bestPriceBMO.sort((a,b) => {
                 return b.bestValueScore - a.bestValueScore
             })
-            console.log(bestPriceBMO[0])
+            console.log(bestPriceBMO)
             const bestValueForBMO = bestPriceBMO[0];
             bestAtThePrice.textContent = bestValueForBMO.name + ": Pris: " + bestValueForBMO.price + " kr. ";
 })}

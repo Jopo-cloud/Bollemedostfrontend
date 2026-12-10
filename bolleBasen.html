@@ -2,10 +2,12 @@
 <html lang="da">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="bolleBasen.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bollebasen</title>
+    <link rel="stylesheet" href="bolleBasen.css">
+    <script src="bolleGuide.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="main.css">
+
 
 </head>
 <body>
@@ -39,71 +41,137 @@
 </header>
 <section class="top3-section">
 
-<h2>Et kig på toppen</h2>
-
-<p class="??">
-Se de bedst bedømte steder i hver kategori
-</p>
-<select id="chooseArea">
-
-    <option value="Amager"> Amager</option>
-    <option value="Bali"> Bali</option>
-    <option value="Berlin"> Berlin</option>
-    <option value="Charlottenlund"> Charlottenlund</option>
-    <option value="Christianshavn"> Christianshavn</option>
-    <option value="Dunkerque"> Dunkerque</option>
-    <option value="Esbjerg"> Esbjerg</option>
-    <option value="Faaborg"> Fåborg</option>
-    <option value="Frederiksberg"> Frederiksberg</option>
-    <option value="Hørsholm"> Hørsholm</option>
-    <option value="Indre By"> Indre By </option>
-    <option value="Kastrup"> Kastrup </option>
-    <option value="Kastrup Lufthavn"> Kastrup Lufthavn </option>
-    <option value="Lemvig"> Lemvig </option>
-    <option value="Lyngby"> Lyngby </option>
-    <option value="Nordvest"> Nordvest </option>
-    <option value="Nuuk"> Nuuk </option>
-    <option value="Nørrebro"> Nørrebro </option>
-    <option value="Oaxaca"> Oaxaca </option>
-    <option value="Odense"> Odense </option>
-    <option value="Paris"> Paris </option>
-    <option value="Reffen"> Reffen </option>
-    <option value="Ringsted"> Ringsted </option>
-    <option value="Rom"> Rom </option>
-    <option value="Silkeborg"> Silkeborg </option>
-    <option value="Sjællands Odde"> Sjællands Odde </option>
-    <option value="Slagelse"> Slagelse </option>
-    <option value="Sorø"> Sorø </option>
-    <option value="Sydhavn"> Sydhavn </option>
-    <option value="Valby"> Valby </option>
-    <option value="Vesterbro"> Vesterbro </option>
-    <option value="Viborg"> Viborg </option>
-    <option value="Østerbro"> Østerbro </option>
-    <option value="Aarhus"> Århus</option>
-
-</select>
-<select id="category">
-    <option value="bmo"> Højest bedømte BMO</option>
-    <option value="kit"> Højest bedømte fuldendte KIT</option>
-    <option value="ost"> De bedste oste</option>
-    <option value="kaffe"> Bedste kaffe</option>
-    <option value="bolle"> Bedste boller</option>
-    <option value="sødt"> Bedste søde bagværk</option>
-    <option value="smør"> Bedste smør</option>
-</select>
-
-<div id="top3List"> </div>
-
-    <p> Find dem på BolleMappet
-    <button onclick="window.location.href='bolleMap.html'" class="bolleMapbtn"> Det du søger findes her </button>
+    <h2>Et kig på toppen</h2>
+    <p> </p>
+    <p class="bestCat">
+        Se de bedst bedømte steder i hver kategori
     </p>
+    <select id="chooseArea" class="dropDown">
+
+        <option value="Amager"> Amager</option>
+        <option value="Bali"> Bali</option>
+        <option value="Berlin"> Berlin</option>
+        <option value="Charlottenlund"> Charlottenlund</option>
+        <option value="Christianshavn"> Christianshavn</option>
+        <option value="Dunkerque"> Dunkerque</option>
+        <option value="Esbjerg"> Esbjerg</option>
+        <option value="Faaborg"> Fåborg</option>
+        <option value="Frederiksberg"> Frederiksberg</option>
+        <option value="Hørsholm"> Hørsholm</option>
+        <option value="Indre By"> Indre By </option>
+        <option value="Kastrup"> Kastrup </option>
+        <option value="Kastrup Lufthavn"> Kastrup Lufthavn </option>
+        <option value="Lemvig"> Lemvig </option>
+        <option value="Lyngby"> Lyngby </option>
+        <option value="Nordvest"> Nordvest </option>
+        <option value="Nuuk"> Nuuk </option>
+        <option value="Nørrebro"> Nørrebro </option>
+        <option value="Oaxaca"> Oaxaca </option>
+        <option value="Odense"> Odense </option>
+        <option value="Paris"> Paris </option>
+        <option value="Reffen"> Reffen </option>
+        <option value="Ringsted"> Ringsted </option>
+        <option value="Rom"> Rom </option>
+        <option value="Silkeborg"> Silkeborg </option>
+        <option value="Sjællands Odde"> Sjællands Odde </option>
+        <option value="Slagelse"> Slagelse </option>
+        <option value="Sorø"> Sorø </option>
+        <option value="Sydhavn"> Sydhavn </option>
+        <option value="Valby"> Valby </option>
+        <option value="Vesterbro"> Vesterbro </option>
+        <option value="Viborg"> Viborg </option>
+        <option value="Østerbro"> Østerbro </option>
+        <option value="Aarhus"> Århus</option>
+
+    </select>
+    <select id="category" class="dropDown">
+        <option value="bmo"> Højest bedømte BMO</option>
+        <option value="kit"> Højest bedømte fuldendte KIT</option>
+        <option value="ost"> De bedste oste</option>
+        <option value="kaffe"> Bedste kaffe</option>
+        <option value="bolle"> Bedste boller</option>
+        <option value="sødt"> Bedste søde bagværk</option>
+        <option value="smør"> Bedste smør</option>
+    </select>
+
+    <div id="top3List"> </div>
+    <button onclick="window.location.href='bolleMap.html'" class="bolleMapbtn"> Find dem på BolleMappet her!</button>
 </section>
+
 
 <section class="bestForTheBuck">
-<h3> Den bedste BMO til prisen:</h3>
-<div id="bestValuePrice"> </div>
+    <h3> Den bedste BMO til prisen:</h3>
+
+
+    <div id="bestValuePrice"> </div>
+
 </section>
 
+<section id="aboutForms">
+
+    <div class="scoreFormel">
+    <h3> BMO score</h3>
+
+        <p> BMO-scoren måler kvaliteten af sammensætningen af bolle, ost og smør</p>
+
+
+<section class="calculateFormel">
+    <div class="firstStep">
+        <div class="formelTop">
+            3 * Bolle + 2 * Ost + 1 * Smør
+        </div>
+
+        <div class="formelLine">  </div>
+
+            <div class="formelButtom">  6 </div>
+    </div>
+
+    <div class="formelMinus"> - </div>
+
+    <div class="secondStep">
+
+    <div class="formelTop">max - min </div>
+
+    <div class="formelLine"> </div>
+
+    <div class="formelButtom">12 </div>
+
+    </div>
+</section>
+        <h3> KIT score</h3>
+
+        <p> KIT-scoren er lavet for at kunne vurdere hele oplevelsen af både BMO, sødt bagværk og kaffe</p>
+
+
+            <section class="calculateFormel kitFormel">
+
+                <div class="firstStep">
+                <div class="formelTop"> 3 × Bolle + 2 × Ost + 2 × Sødt + 1 × Smør
+                    + 1 × Kaffe </div>
+                <div class="formelLine"> </div>
+
+                <div class="formelButtom"> 9</div>
+
+                </div>
+                <div class="formelMinus"> - </div>
+
+                <div class="secondStep">
+
+                <div class="formelTop"> max - min </div>
+
+                    <div class="formelLine"> </div>
+
+                    <div class="formelButtom"> 18</div>
+
+                </div>
+
+        </section>
+
+        <p> Begge scorerne er baseret på et vægtet gennemsnit og er afrundet til 1 decimal</p>
+    </div>
+
+    <div class="bestValueFormel"> </div>
+</section>
 
 <footer>
     <p> Find din næste BMO </p>
