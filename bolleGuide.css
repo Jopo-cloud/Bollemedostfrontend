@@ -10,10 +10,73 @@ h1{
 }
 
 .guide-card {
-    background-color: var(--card-background) ;
+    background-color: var(--highlight) ;
     border: 1px solid var(--border);
     border-radius: 16px;
     padding: 16px;
+}
+
+#bedsteBMOGC {
+    mask: radial-gradient(circle 20px at 10% 0%, transparent 100%, black 100%),
+        radial-gradient(circle 15px at 100% 40%, transparent 98%, black 100%),
+        radial-gradient(circle 12px at 70% 100%, transparent 98%, black 100%);
+
+
+
+    mask-composite: intersect;
+
+
+
+}
+
+#topSmorGC {
+    mask: radial-gradient(circle 10px at 0% 60%, transparent 100%, black 100%),
+    radial-gradient(circle 10px at 100% 20%, transparent 98%, black 100%),
+    radial-gradient(circle 15px at 65% 100%, transparent 98%, black 100%);
+
+
+
+    mask-composite: intersect;
+}
+
+#topOstGC {
+    mask: radial-gradient(circle 20px at 40% 0%, transparent 100%, black 100%),
+    radial-gradient(circle 15px at 100% 30%, transparent 98%, black 100%),
+    radial-gradient(circle 20px at 0% 100%, transparent 98%, black 100%);
+
+
+
+    mask-composite: intersect;
+}
+
+#topKaffeGC {
+    mask: radial-gradient(circle 10px at 80% 0%, transparent 100%, black 100%),
+    radial-gradient(circle 15px at 100% 20%, transparent 98%, black 100%),
+    radial-gradient(circle 18px at 45% 100%, transparent 98%, black 100%);
+
+
+
+    mask-composite: intersect;
+}
+
+#topSodeGC {
+    mask: radial-gradient(circle 17px at 22% 0%, transparent 100%, black 100%),
+    radial-gradient(circle 12px at 100% 36%, transparent 98%, black 100%),
+    radial-gradient(circle 15px at 52% 100%, transparent 98%, black 100%);
+
+
+
+    mask-composite: intersect;
+}
+
+#topKitScoreGC {
+    mask: radial-gradient(circle 12px at 87% 0%, transparent 100%, black 100%),
+    radial-gradient(circle 16px at 100% 67%, transparent 98%, black 100%),
+    radial-gradient(circle 20px at 10% 100%, transparent 98%, black 100%);
+
+
+
+    mask-composite: intersect;
 }
 
 .guide-card h3 {

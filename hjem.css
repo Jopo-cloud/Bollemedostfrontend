@@ -126,7 +126,7 @@ footer a {
     display: block;
 }
 
-.boks2 {
+.boks2, .boks3 {
     width: auto;
     height: auto;
     border-radius: 24px;
