@@ -111,8 +111,32 @@ h1{
 
 
 
-/* Tablet og desktop */
-@media (min-width: 768px) {
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .guide-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 1100px;
+        margin: 0 auto;
+        gap: 20px;
+    }
+
+    .guide-card {
+        padding: 24px;
+    }
+
+    .guide-card h3 {
+        font-size: 26px;
+    }
+
+    .guide-card p {
+        font-size: 16px;
+    }
+
+    .cafe-name {
+        font-size: 20px;
+    }
+
     #votingResults {
         max-width: 600px;
         margin: 0 auto;
