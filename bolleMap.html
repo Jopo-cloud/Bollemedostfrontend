@@ -12,7 +12,7 @@
 
 
 
-    <nav>
+    <nav id="desktopNav">
         <ul>
             <li><a href="hjem.html"> <img src="Billeder/bmo - logo.png" class="logo" alt="gå til forsiden"></a> </li>
             <li><a href="bolleGuide.html">Den bedste bolle</a></li>
@@ -20,6 +20,25 @@
             <li><a href="bolleBasen.html">Det nørdede hjørne</a></li>
         </ul>
 
+    </nav>
+
+
+
+    <div id="phoneHeader">
+        <a href="hjem.html"> <img src="Billeder/bmo - logo.png" class="logo" alt="gå til forsiden"></a>
+        <button id="bmoMenuButton">
+            <span id="topBun"></span>
+            <span id="middlePart"></span>
+            <span id="bottomBun"></span>
+        </button>
+    </div>
+
+    <nav id="phoneNav">
+        <ul>
+            <li><a href="bolleGuide.html">Den bedste bolle</a></li>
+            <li><a href="bolleMap.html" class="active">BolleMap</a></li>
+            <li><a href="bolleBasen.html">Det nørdede hjørne</a></li>
+        </ul>
     </nav>
 
 </header>
@@ -34,7 +53,7 @@
 
     <p>Vi har besøgt steder med BMO i København, Aarhus, Faaborg, Slagelse og sågar et par enkelte steder i udlandet. På kortet kan du se, hvilke steder vi har besøgt i dit nabolag.
     </p>
-    <p>Klik i øverste højre hjørne for fuldskærm.
+    <p>Klik i øverste højre hjørne for fuldskærm.<br> Klik i øverste venstre hjørne for at filtrere mellem de forskellige slags.
     </p>
 
 
@@ -50,7 +69,11 @@
 
 
 
-
+<footer>
+    <p> Find din næste BMO </p>
+    <a href="https://www.instagram.com/bolle.med.ost">@bolle.med.ost</a>
+</footer>
 <script type="module" src="bolleMap.js"></script>
+<script type="module" src="main.js"></script>
 </body>
 </html>
