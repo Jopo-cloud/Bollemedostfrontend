@@ -10,7 +10,7 @@ h1{
 }
 
 .guide-card {
-    background-color: var(--card-background) ;
+    background-color: var(--highlight) ;
     border: 1px solid var(--border);
     border-radius: 16px;
     padding: 16px;
