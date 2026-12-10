@@ -1,5 +1,5 @@
 .bolleMapbtn {
-    width: 100%;
+    width: auto;
     min-height: 44px;
     background-color: var(--primary);
     color: var(--text);
@@ -10,27 +10,39 @@
     cursor: pointer;
 }
 
-.top3-section {
+.top3-section, .bestForTheBuck, #aboutForms {
     text-align: center;
+    width: 100%;
+    height: 100%;
 
 }
 
 .dropDown {
     border-radius: 10px;
-    min-height: 44px;
+    min-height: 35px;
     background-color: var(--primary);
     color: var(--text);
     border: none;
     margin-bottom: 12px;
     cursor: pointer;
     text-align: center;
+    width: auto;
+    height: auto;
 }
 
-.calculateFormel {
+.calculateFormel{
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 15px;
+    background-color: var(--primary);
+    color: var(--text);
+    border-radius: 10px;
+    font-size: 12px;
+    width: auto;
+    height: auto;
+    margin: 20px auto;
+
 }
 
 .firstStep,
@@ -38,18 +50,68 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: auto;
+    height: auto;
 }
 
 .formelLine {
     width: 100%;
-    min-height: 2px;
+    min-height: 1px;
     background-color: black;
 }
 
 .formelMinus {
     margin: 15px;
+    width: auto;
+    height: auto;
 }
-.kitFormel .formelTop, .calculateFormel {
+.kitFormel,
+.formelTop{
     font-size: 12px;
     white-space: nowrap;
+    width: auto;
+    height: auto;
+}
+.kitFormel{
+    width: auto;
+    height: auto;
+    margin: 20px auto;
+}
+
+.bestForTheBuck {
+
+}
+#excelImage {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+}
+/*laptop view*/
+@media (min-width: 765px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;}
+    .calculateFormel{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        background-color: var(--primary);
+        color: var(--text);
+        border-radius: 10px;
+        font-size: 12px;
+        width: 65%;
+        height: auto;
+        margin: 20px auto;
+
+    }
+}
+/*telefon view*/
+@media (max-width: 764px) {
+
+    main, header { width: 92%; }
+    .logo { width: 70px; }
+    header nav ul { gap: 8px; }
+    .hero h1 { font-size: 1.8rem; }
 }

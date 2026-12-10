@@ -40,7 +40,7 @@ categoryDropDown.addEventListener("change", () => {
 
 showTop3(categoryDropDown.value, areaDropDown.value);
 
-console.log("Jeg er inde")
+
 function bestAtPrice (area) {
     fetch(`http://localhost:3000/bollebasen/bestAtPrice?area=${area}`)
         .then(response => {
@@ -69,11 +69,6 @@ function bestAtPrice (area) {
             bestAtThePrice.textContent = bestValueForBMO.name + ": Pris: " + bestValueForBMO.price + " kr. ";
 })}
 bestAtPrice(areaDropDown.value)
-
-
-
-
-
 
 /*  Nedenstående er gemt til at hente og lave en chart
 fetch("http://localhost:3000/bollebasen/top3")
