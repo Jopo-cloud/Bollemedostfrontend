@@ -40,7 +40,7 @@ categoryDropDown.addEventListener("change", () => {
 
 showTop3(categoryDropDown.value, areaDropDown.value);
 
-console.log("Jeg er inde")
+
 function bestAtPrice (area) {
     fetch(`http://localhost:3000/bollebasen/bestAtPrice?area=${area}`)
         .then(response => {
