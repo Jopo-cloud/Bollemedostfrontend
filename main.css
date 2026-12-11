@@ -53,6 +53,13 @@ header nav a.active {
     text-decoration: underline;
     text-underline-offset: 6px;
 }
+header nav a {
+    color: var(--text);
+    font-family: var(--font-heading);
+    text-decoration: none;
+    font-size: 20px;
+}
+
 
 header {
     width: 85%;
@@ -61,6 +68,12 @@ header {
     box-sizing: border-box;
     display: flex;
     align-items: center;
+}
+header nav a {
+    color: var(--text);
+    font-family: var(--font-heading);
+    text-decoration: none;
+    font-size: 20px;
 }
 
 header nav {
