@@ -113,6 +113,22 @@
     box-sizing: border-box;
     text-align: center;
 }
+
+#excelTable{
+    border-radius: 12px;
+    padding: 20px;
+    width: 85%;
+    max-width: 1200px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#excelTable .gridjs-th {
+    background-color: var(--primary);
+    color: var(--text);
+}
+
 /*laptop view*/
 @media (min-width: 765px) {
     .grid {
