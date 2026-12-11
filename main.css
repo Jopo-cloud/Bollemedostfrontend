@@ -117,6 +117,17 @@ footer a {
     color: var(--accent);
 }
 
+/* Instagram logo*/
+.insta-logo {
+    width: 65px;
+    height: auto;
+}.insta-link {
+     display: inline-flex;
+     align-items: center;
+     gap: 20px;
+     text-decoration: none;
+     color: inherit;;
+ }
 
 
 /* BURGER MENU/BMO MENU styling */
