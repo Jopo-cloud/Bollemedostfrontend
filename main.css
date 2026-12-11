@@ -43,14 +43,6 @@ h1, h2, h3, h4 {
 /* Buttons and inputs */
 button, input, select, textarea {
     font-family: var(--font-body);
-}
-
-/* Header CSS */
-header nav a {
-    color: var(--text);
-    font-family: var(--font-heading);
-    text-decoration: none;
-    font-size: 20px;
 
 }
 
@@ -102,8 +94,8 @@ header nav ul {
 
 /* Footer */
 footer {
-    background-color: var(--text);
-    color: var(--highlight);
+    background-color: var(--background);
+    color: var(--text);
     text-align: center;
     padding: 24px 16px;
 }
