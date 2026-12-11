@@ -132,12 +132,44 @@ footer a {
     #phoneNav.open{
         display: block;
     }
+    #phoneNav a:hover{
+        color: var(--text);
+
+    }
+    /* IKONER til phoneNav*/
+    #phoneNav a::after{
+        content: ">";
+        margin-left: auto;
+    }
+    #phoneNav a[href= "bolleMap.html"]::before{
+        content:url("phoneNavIkoner/map-pin.svg");
+    }
+    #phoneNav a[href= "bolleBasen.html"]::before {
+        content: url("phoneNavIkoner/chart-no-axes-column.svg");
+    }
+    #phoneNav a[href= "bolleGuide.html"]::before {
+        content: url("phoneNavIkoner/star.svg");
+    }
+    #phoneNav li{
+        width: 100%;
+    }
+    /*IKONER til phoneNav*/
+    #phoneNav a.active{
+        background-color: var(--highlight);
+    }
+    #phoneNav a{
+        display:flex;
+        align-items: center;
+        gap:12px;
+        padding: 12px;
+        border-radius: 8px;
+    }
     #phoneNav{
         width:100%;
-        background-color: var(--card-background);
+        background-color: var(--primary);
         border-radius: 12px;
         border: 1px solid var(--border);
-        padding: 12px;
+        padding: 10px;
         box-sizing: border-box;
     }
     #phoneHeader{
