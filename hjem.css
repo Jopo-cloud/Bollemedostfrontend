@@ -126,11 +126,11 @@ blockquote a {
     display: block;
 }
 
-.boks2,{
+.boks2 {
     width: auto;
     height: auto;
     border-radius: 24px;
-    background: var(--highlight);
+    background:var(--highlight);
     border-radius: 24px;
     padding: 16px;
 }
@@ -162,11 +162,39 @@ blockquote a {
 }
 
 
+/*quotes på forsiden*/
+.citater {
+    display: flex;
+    background: var(--text);
+    padding: 26px 16px;
+}
 
+.citater blockquote {
+    flex: 1;
+    margin: 0;
+    padding: 0 24px;
+    background: transparent;
+    color: var(text);
+    border-left: 1px solid #5a4a3f;
+}
 
+.citater blockquote:first-child {
+    border-left: none;
+}
 
-
-
+.citater p {
+    font-size: 0.85rem;
+}
+/*logo*/
+.insta-logo {
+    width: 40px;
+    height: auto;
+}.insta-link {
+     display: inline-flex;
+     align-items: center;
+     gap: 20px;
+     text-decoration: none;
+     color: inherit;;}
 
 
 /*laptop view*/
