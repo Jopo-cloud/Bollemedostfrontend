@@ -134,6 +134,7 @@ footer a {
     }
     #phoneNav a:hover{
         color: var(--text);
+    background-color: var(--highlight);
 
     }
     /* IKONER til phoneNav*/
@@ -154,9 +155,8 @@ footer a {
         width: 100%
     }
     /*IKONER til phoneNav*/
-    #phoneNav a.active{
-        background-color: var(--highlight);
-    }
+
+
     #phoneNav a{
         display:flex;
         align-items: center;
