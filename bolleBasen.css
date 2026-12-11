@@ -17,6 +17,18 @@
 
 }
 
+#top3List {
+    background-color: var(--highlight);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    width: 85%;
+    max-width: 800px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
 .dropDown {
     border-radius: 10px;
     min-height: 35px;
