@@ -142,6 +142,9 @@ footer a {
         content: ">";
         margin-left: auto;
     }
+    #phoneNav a[href="hjem.html"]::before{
+        content: url("phoneNavIkoner/house.svg");
+    }
     #phoneNav a[href= "bolleMap.html"]::before{
         content:url("phoneNavIkoner/map-pin.svg");
     }
