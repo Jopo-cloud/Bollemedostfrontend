@@ -4,7 +4,8 @@ const valgtOmraade ="Sjælland"
 // valgte at gå fra område til bynavn så admin mere kan
 // Kig i MySQL for by-navne
 // Det skal være administrativt at ændre bydel, så brugeren blot skal stemme på cafeen i den valgte bydel.
-const valgtBy_navn = "Østerbro"
+// Har lavet det så man kan stemme flere gange, ellers ville det ikke give mening ift. test.
+const valgtBy_navn = "Nørrebro"
 
 // Henter og viser fremtidige lokationer
 /*function getFutureLocations(omraade) {
