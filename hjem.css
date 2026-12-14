@@ -133,7 +133,6 @@ blockquote a {
     height: auto;
     border-radius: 24px;
     background:var(--highlight);
-    border-radius: 24px;
     padding: 16px;
 }
 .boks2, .boks3{
