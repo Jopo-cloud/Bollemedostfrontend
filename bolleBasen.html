@@ -7,6 +7,8 @@
     <script src="bolleGuide.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="main.css">
+    <link href="https://unpkg.com/gridjs/dist/theme/mermaid.min.css" rel="stylesheet" />
+    <!-- rammen til excel arket taget fra gridjs -->
 
 
 </head>
@@ -190,13 +192,14 @@ Gå på opdagelse i statistikkerne og se hvad der gemmer sig bag tallene</p>
     <div class="bestValueFormel"> </div>
 </section>
 
-<img id="excelImage"  src="Billeder/excelbillede.png" alt="Oversigt over al BMO-data">
+<div id="excelTable"></div>
 
 <footer>
     <a href="https://www.instagram.com/bolle.med.ost" target="_blank" class="insta-link">
         <img src="Billeder/Osteinstagram.png" alt="Følg os på Instagram" class="insta-logo">
     </a>
 </footer>
+<script src="https://unpkg.com/gridjs/dist/gridjs.umd.js"></script>
 <script src="bolleBasen.js"></script>
 <script src="main.js"></script>
 </body>

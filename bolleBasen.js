@@ -70,6 +70,42 @@ function bestAtPrice (area) {
 })}
 bestAtPrice(areaDropDown.value)
 
+
+
+function excelBMOData () {
+    fetch("Bollebasen%20filer/BMO_data.csv")
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Kunne ikke hente data");
+            }
+            return response.text();
+            })
+        .then(data => {
+            // splitter dataen ved linjeskift, og laver hver row til et array
+            const rows = data.split("\n");
+            // splitter og opdeler i kolonnenavne/overskrifter
+            const coloums = rows[0].split(";");
+
+            // springer første række over, opdeler de resterende rækker i kolonner
+            const excelData = rows.slice(1).map(row => row.split(";"));
+
+            new gridjs.Grid({
+                columns: coloums,
+                data: excelData,
+                search: true,
+                sort: true,
+                language: {
+                    search: {
+                        placeholder: "Søg her..."
+                    }
+                }
+            }).render(document.getElementById("excelTable"))
+            console.log(excelData)
+        });
+}
+
+
+excelBMOData()
 /*  Nedenstående er gemt til at hente og lave en chart
 fetch("http://localhost:3000/bollebasen/top3")
 
