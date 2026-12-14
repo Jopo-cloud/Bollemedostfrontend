@@ -128,7 +128,7 @@ blockquote a {
     display: block;
 }
 
-.boks2  {
+.boks2, .boks3  {
     width: auto;
     height: auto;
     border-radius: 24px;
@@ -164,6 +164,28 @@ blockquote a {
 }
 
 
+.link_til_næste_bolle a, .link_til_næste_bolle a:visited {
+    color: var(--text);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link_til_næste_bolle a:hover {
+    color: var(--accent);
+}
+
+
+.citater-titel {
+    grid-column: 1 / -1;   /* strækker sig over alle 3 kolonner */
+    text-align: center;
+    margin: 0 0 20px;
+    color: var(--border);
+    font-size: 1.4rem;
+}
+
+.citater blockquote:first-of-type {
+    border-left: none;
+}
 /*quotes på forsiden*/
 .citater {
     display: grid;
